@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cap 21 - Aula 04: Tabelas grandes em HTML</title>
+    <style>
+        table {
+            width: 400px;
+            border-collapse: collapse;
+        }
+
+        td, th {
+            border: 1px solid black;
+            padding: 10px;
+        }
+
+        thead, tfoot {
+            background-color: rgb(192, 225, 255);
+        }
+
+        .num {
+            text-align: right;
+        }
+
+        caption {
+            padding: 5px;
+            background-color: rgb(176, 176, 176);
+        }
+
+        /* Efeito zebrado even, odd ou 2n*/
+        tbody > tr:nth-child(even) {
+            background-color: lightgrey;
+        }
+
+        /* Fixando cabeçalho para tabelas grandes */
+        table {
+            position: relative;
+        }
+
+        thead th {
+            position: sticky;
+            top: -1px;
+            background-color: rgb(192, 225, 255);
+        }
+
+    </style>
+</head>
+<body>
+    <table>
+        <caption>População por estado</caption>
+        <thead>
+            <tr>
+                <th>Estado</th>
+                <th>População</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>São Paulo</td>
+                <td class="num">45 919 049</td>
+            </tr>
+            <tr>
+                <td>Rio de Janeiro</td>
+                <td class="num">17 264 943</td>
+            </tr>
+            <tr>
+                <td>Ceará</td>
+                <td class="num">9 123 078</td>
+            </tr>
+            <tr>
+                <td>Ceará</td>
+                <td class="num">9 123 078</td>
+            </tr>
+            <tr>
+                <td>Ceará</td>
+                <td class="num">9 123 078</td>
+            </tr>
+            <tr>
+                <td>Ceará</td>
+                <td class="num">9 123 078</td>
+            </tr>
+            <tr>
+                <td>Ceará</td>
+                <td class="num">9 123 078</td>
+            </tr>
+            <tr>
+                <td>Ceará</td>
+                <td class="num">9 123 078</td>
+            </tr>
+            <tr>
+                <td>Ceará</td>
+                <td class="num">9 123 078</td>
+            </tr>
+            <tr>
+                <td>Ceará</td>
+                <td class="num">9 123 078</td>
+            </tr>
+        </tbody>
+
+        <tfoot>
+            <th>Total de Habitantes</th>
+            <td class="num"><strong>72 307 070</strong></td>
+        </tfoot>
+    </table>
+
+    <p>
+        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Cum nemo quaerat et cupiditate animi at quis corporis aliquam totam sint, fugit inventore temporibus excepturi maiores tempore sequi ex. Natus, libero. Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatum beatae quibusdam consequatur, autem eligendi error, sequi libero distinctio animi possimus natus sint nam fugit obcaecati eaque impedit eveniet quas. Est? Lorem ipsum dolor sit amet consectetur adipisicing elit. Commodi enim quos voluptate, omnis quasi suscipit magnam in at voluptatibus illo voluptates deleniti culpa laudantium ut, voluptas ducimus pariatur architecto possimus. Lorem ipsum dolor sit, amet consectetur adipisicing elit. Autem dolorum quae impedit, blanditiis vel sint sit veritatis aperiam nesciunt dolore eaque, provident eius. Delectus nihil, aliquid impedit enim consequuntur magnam!
+    </p>
+
+    <p>
+        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Cum nemo quaerat et cupiditate animi at quis corporis aliquam totam sint, fugit inventore temporibus excepturi maiores tempore sequi ex. Natus, libero. Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatum beatae quibusdam consequatur, autem eligendi error, sequi libero distinctio animi possimus natus sint nam fugit obcaecati eaque impedit eveniet quas. Est? Lorem ipsum dolor sit amet consectetur adipisicing elit. Commodi enim quos voluptate, omnis quasi suscipit magnam in at voluptatibus illo voluptates deleniti culpa laudantium ut, voluptas ducimus pariatur architecto possimus. Lorem ipsum dolor sit, amet consectetur adipisicing elit. Autem dolorum quae impedit, blanditiis vel sint sit veritatis aperiam nesciunt dolore eaque, provident eius. Delectus nihil, aliquid impedit enim consequuntur magnam!
+    </p>
+
+    <p>
+        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Cum nemo quaerat et cupiditate animi at quis corporis aliquam totam sint, fugit inventore temporibus excepturi maiores tempore sequi ex. Natus, libero. Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatum beatae quibusdam consequatur, autem eligendi error, sequi libero distinctio animi possimus natus sint nam fugit obcaecati eaque impedit eveniet quas. Est? Lorem ipsum dolor sit amet consectetur adipisicing elit. Commodi enim quos voluptate, omnis quasi suscipit magnam in at voluptatibus illo voluptates deleniti culpa laudantium ut, voluptas ducimus pariatur architecto possimus. Lorem ipsum dolor sit, amet consectetur adipisicing elit. Autem dolorum quae impedit, blanditiis vel sint sit veritatis aperiam nesciunt dolore eaque, provident eius. Delectus nihil, aliquid impedit enim consequuntur magnam!
+    </p>
+
+    <p>
+        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Cum nemo quaerat et cupiditate animi at quis corporis aliquam totam sint, fugit inventore temporibus excepturi maiores tempore sequi ex. Natus, libero. Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatum beatae quibusdam consequatur, autem eligendi error, sequi libero distinctio animi possimus natus sint nam fugit obcaecati eaque impedit eveniet quas. Est? Lorem ipsum dolor sit amet consectetur adipisicing elit. Commodi enim quos voluptate, omnis quasi suscipit magnam in at voluptatibus illo voluptates deleniti culpa laudantium ut, voluptas ducimus pariatur architecto possimus. Lorem ipsum dolor sit, amet consectetur adipisicing elit. Autem dolorum quae impedit, blanditiis vel sint sit veritatis aperiam nesciunt dolore eaque, provident eius. Delectus nihil, aliquid impedit enim consequuntur magnam!
+    </p>
+
+    <p>
+        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Cum nemo quaerat et cupiditate animi at quis corporis aliquam totam sint, fugit inventore temporibus excepturi maiores tempore sequi ex. Natus, libero. Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatum beatae quibusdam consequatur, autem eligendi error, sequi libero distinctio animi possimus natus sint nam fugit obcaecati eaque impedit eveniet quas. Est? Lorem ipsum dolor sit amet consectetur adipisicing elit. Commodi enim quos voluptate, omnis quasi suscipit magnam in at voluptatibus illo voluptates deleniti culpa laudantium ut, voluptas ducimus pariatur architecto possimus. Lorem ipsum dolor sit, amet consectetur adipisicing elit. Autem dolorum quae impedit, blanditiis vel sint sit veritatis aperiam nesciunt dolore eaque, provident eius. Delectus nihil, aliquid impedit enim consequuntur magnam!
+    </p>
+</body>
+</html>
